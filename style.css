@@ -1,0 +1,602 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  overflow-x: hidden;
+}
+
+header {
+  width: 100%;
+  padding: 20px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+}
+
+.logo span {
+  color: #ffb800;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.auth a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #333;
+}
+
+.auth .signup {
+  border: 1px solid #333;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.auth .signup:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* Hero section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 8%;
+  position: relative;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 550px;
+}
+
+.hero-text h5 {
+  color: #ff4b2b;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  line-height: 1.2;
+  color: #1a1a3d;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  position: relative;
+  color: #1a1a3d;
+}
+
+.hero-text h1 span::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  background: #ff4b2b;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.hero-text p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-primary {
+  background: #f9a826;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #e69010;
+}
+
+.btn-demo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.btn-demo::before {
+  content: "▶";
+  font-size: 14px;
+  background: #ff4b2b;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.hero-img {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-img img {
+  max-width: 420px;
+  border-radius: 12px;
+}
+
+
+
+/* Destinations Section */
+.destinations {
+  padding: 80px 8%;
+  text-align: center;
+  background: #fafafa;
+}
+
+.section-header .subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.section-header .title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a3d;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-body {
+  padding: 16px;
+  text-align: left;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a3d;
+}
+
+.price {
+  font-weight: 600;
+  color: #444;
+}
+
+.trip {
+  font-size: 14px;
+  color: #777;
+}
+
+
+
+/* Steps Section */
+.steps {
+  padding: 80px 8%;
+  display: flex;
+  justify-content: center;
+}
+
+.steps-content {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.steps-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.steps-text .subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.steps-text .title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a3d;
+  margin-bottom: 30px;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.step-item .icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-item h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a3d;
+  margin-bottom: 6px;
+}
+
+.step-item p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Right Card */
+.steps-card {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+.main-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  max-width: 350px;
+}
+
+.main-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.main-card .card-body {
+  padding: 16px;
+}
+
+.main-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #1a1a3d;
+}
+
+.main-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.card-footer {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.people {
+  font-size: 13px;
+  color: #777;
+}
+
+/* Mini card overlay */
+.mini-card {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  padding: 12px;
+  position: absolute;
+  bottom: -40px;
+  right: -40px;
+  width: 240px;
+}
+
+.mini-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.mini-card .status {
+  font-size: 12px;
+  color: #888;
+}
+
+.mini-card h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a3d;
+}
+
+.progress {
+  background: #eee;
+  height: 4px;
+  border-radius: 3px;
+  margin: 6px 0;
+  width: 100%;
+  position: relative;
+}
+
+.progress .bar {
+  background: #5a4fcf;
+  height: 100%;
+  border-radius: 3px;
+}
+
+.percent {
+  font-size: 11px;
+  color: #666;
+}
+
+
+
+/* Subscribe Section */
+.subscribe {
+  padding: 60px 8%;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe-box {
+  background: #f9f6ff;
+  border-radius: 20px;
+  padding: 50px;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.subscribe-box h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.subscribe-form input {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  flex: 1;
+  min-width: 200px;
+}
+
+.subscribe-form button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+  opacity: 0.9;
+}
+
+/* Footer */
+.footer {
+  padding: 60px 8% 20px;
+  background: #fff;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-brand h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a3d;
+  margin-bottom: 10px;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #666;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+}
+
+.footer-links h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #1a1a3d;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff5e62;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+}
+
+
+
+
+
+/* Responsive */
+@media (max-width: 992px) {
+  header {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-text p {
+    font-size: 13px;
+  }
+
+  .hero-img {
+    justify-content: center;
+  }
+
+  .hero-img img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .steps-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
